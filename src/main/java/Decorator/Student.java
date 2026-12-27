@@ -1,9 +1,9 @@
 package Decorator;
 
 interface Student {
-    public String getName();
+    String getName();
 
-    public int getAge();
+    int getAge();
 
-    public Group getGroup();
+    Group getGroup();
 }

@@ -1,9 +1,9 @@
 package Adapter;
 
 interface Bachelor {
-    public String getName();
+    String getName();
 
-    public int getAge();
+    int getAge();
 
-    public Group getGroup();
+    Group getGroup();
 }

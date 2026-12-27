@@ -1,7 +1,7 @@
 package Adapter;
 
 interface Student {
-    public String getName();
+    String getName();
 
-    public int getAge();
+    int getAge();
 }

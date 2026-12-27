@@ -9,23 +9,26 @@ public class StrategyTest {
     private final float b = 2;
 
     @Test
-    public void AdditionTest () {
+    public void AdditionTest() {
         Calculator calculator = new Calculator(new Addition());
-        assertEquals(14, calculator.calculate(12, 2));
+        assertEquals(14, calculator.calculate(a, b));
     }
+
     @Test
-    public void SubstractionTest () {
+    public void SubstractionTest() {
         Calculator calculator = new Calculator(new Substraction());
-        assertEquals(10, calculator.calculate(12, 2));
+        assertEquals(10, calculator.calculate(a, b));
     }
+
     @Test
-    public void MultiplicationTest () {
+    public void MultiplicationTest() {
         Calculator calculator = new Calculator(new Multiplication());
-        assertEquals(24, calculator.calculate(12, 2));
+        assertEquals(24, calculator.calculate(a, b));
     }
+
     @Test
-    public void DivisionTest () {
+    public void DivisionTest() {
         Calculator calculator = new Calculator(new Division());
-        assertEquals(6, calculator.calculate(12, 2));
+        assertEquals(6, calculator.calculate(a, b));
     }
 }
